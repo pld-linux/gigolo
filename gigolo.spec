@@ -1,11 +1,11 @@
 Summary:	GIO/GVfs frontend
 Name:		gigolo
-Version:	0.6.0
+Version:	0.6.1
 Release:	1
 License:	GPL v2
 Group:		Applications/System
 Source0:	https://archive.xfce.org/src/apps/gigolo/0.6/%{name}-%{version}.tar.xz
-# Source0-md5:	77e6c8dfed5243688124c0ed83a3d70f
+# Source0-md5:	32fa45b72a993d5bd74cf34c94e02102
 URL:		https://goodies.xfce.org/projects/applications/gigolo
 BuildRequires:	gettext-tools
 BuildRequires:	glib2-devel >= 1:2.38.0
